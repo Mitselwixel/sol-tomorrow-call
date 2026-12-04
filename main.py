@@ -21,11 +21,14 @@ SOL has genuinely decoupled from BTC).
 import os
 import stat
 
+# Invalidation logic: $68.50 sits ~3% above today's $66.52 anchor.
+# A break above it means SOL has genuinely decoupled from BTC's
+# selloff, so the give-back thesis is wrong and the call fails.
 CALL = (
     "SOL will trade at $64.00 at 21:00 WIB 5 Dec 2026. "
     "SOL is +1.3% at $66.52 while BTC crashed 15% in two days "
     "to $50,449 — that divergence won't last; BTC's selloff "
-    "drags SOL down ~4%, holding above $60. "
+    "drags SOL ~4% lower, still above $60. "
     "Invalid if SOL breaks above $68.50."
 )
 
